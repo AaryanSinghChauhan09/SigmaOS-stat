@@ -18,6 +18,8 @@ name = "stat"
 path = "src/main.rs"
 
 [dependencies]
+chrono = "0.4"
+rustix = { version = "1", features = ["fs"] }
 
 [dev-dependencies]
 pretty_assertions = "1.4"
