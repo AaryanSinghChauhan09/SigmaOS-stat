@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-stat"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "stat(1)-compatible file status reporter"
+upstream = []
+
+[contract]
+provides = ["stat"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
