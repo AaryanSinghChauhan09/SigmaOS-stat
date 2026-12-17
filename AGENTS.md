@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - stat(1)-compatible file status reporter
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-stat-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
