@@ -1,6 +1,6 @@
 ---
 name: sigmaos-stat-maintenance
-description: Maintain SigmaOS-stat (system): stat(1)-compatible file status reporter
+description: "Maintain SigmaOS-stat (system): stat(1)-compatible file status reporter"
 ---
 
 # SigmaOS-stat Maintenance & Parity Skill
