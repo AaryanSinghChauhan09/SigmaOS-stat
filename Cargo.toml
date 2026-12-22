@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS stat — display file or filesystem status"
+description = "stat(1)-compatible file status reporter"
 license = "GPL-3.0-or-later"
 publish = false
 
