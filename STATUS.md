@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  stat
+- Provides:  `stat`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
