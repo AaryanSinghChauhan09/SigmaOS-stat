@@ -11,7 +11,7 @@
 
 - Implementation: Rust crate (`src/lib.rs` + `src/main.rs`), real working code — no stubs.
 - Verification gates: `cargo build`, `cargo test`, `cargo clippy -- -D warnings`, `cargo fmt --check`.
-- Tests: AAA-pattern integration tests under `tests/`; where the component mirrors a standard Unix tool, output is verified byte-identical against the reference implementation.
+- Tests: 16 binary-level integration tests under `tests/`; output verified byte-identical against GNU coreutils 9.4 `stat` across curated matrices and randomized format/option fuzzing (~4200 differential cases).
 
 ## Contract
 

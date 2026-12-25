@@ -236,6 +236,7 @@ name = "sigmaos-stat"
 version = "0.1.0"
 dependencies = [
  "chrono",
+ "libc",
  "pretty_assertions",
  "rustix",
 ]
