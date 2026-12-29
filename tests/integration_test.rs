@@ -125,7 +125,7 @@ fn invalid_directive_fatal() {
 #[test]
 fn format_does_not_interpret_escapes() {
     // GNU: -c/--format prints backslashes literally.
-    let p = fixture("d", b"x");
+    let p = fixture("fmtesc", b"x");
     let (out, err, code) = stat(&["-c", "a\\nb\\t%F", p.to_str().unwrap()]);
     assert_eq!(code, 0, "stderr: {}", s(&err));
     assert!(s(&out).starts_with("a\\nb\\t"), "got: {:?}", out);
