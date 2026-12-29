@@ -1690,7 +1690,7 @@ fn file_directive(ctx: &mut FmtCtx, prefix: &[u8], modc: u8, m: u8, out: &mut Ve
     let allowed: &[u8] = match m {
         b'n' | b'N' | b'A' | b'F' | b'U' | b'G' | b'm' | b'w' | b'x' | b'y' | b'z' | b'C' => b"-",
         b'D' | b'f' | b'a' | b'R' | b't' | b'T' => b"-#0",
-        b'W' | b'X' | b'Y' | b'Z' => b"",
+        b'W'..=b'Z' => b"",
         _ => b"'-0",
     };
     let spec = parse_spec(&prefix[1..], allowed);
