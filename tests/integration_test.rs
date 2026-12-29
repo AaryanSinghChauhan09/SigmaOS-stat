@@ -126,8 +126,8 @@ fn invalid_directive_fatal() {
 fn format_does_not_interpret_escapes() {
     // GNU: -c/--format prints backslashes literally.
     let p = fixture("d", b"x");
-    let (out, _, code) = stat(&["-c", "a\\nb\\t%F", p.to_str().unwrap()]);
-    assert_eq!(code, 0);
+    let (out, err, code) = stat(&["-c", "a\\nb\\t%F", p.to_str().unwrap()]);
+    assert_eq!(code, 0, "stderr: {}", s(&err));
     assert!(s(&out).starts_with("a\\nb\\t"), "got: {:?}", out);
     let _ = std::fs::remove_file(&p);
 }
