@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: stat(1)-compatible file status reporter
- stat(1)-compatible file status reporter
+ SigmaOS component: stat(1)-compatible file status reporter
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
