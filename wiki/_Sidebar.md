@@ -1,6 +1,7 @@
 ## SigmaOS-stat
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-stat — Development Plan
 - [stat_Wiki](stat_Wiki.md) — SigmaOS-stat Component Wiki
 
 ## Fleet
